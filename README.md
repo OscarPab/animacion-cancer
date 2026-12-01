@@ -4,6 +4,25 @@ Cortometraje documental animado en 3D (vertical 1440×2560, 30 fps) sobre el cá
 
 Todo se renderiza en código —three.js dentro de [Remotion](https://www.remotion.dev/)— y el sonido (música y efectos) se sintetiza con Python. No se usa ningún generador de video con IA. La técnica sigue el skill [`claude-animated-shorts`](https://github.com/mromidev/claude-animated-shorts) (licencia MIT): tinta de contorno, desenfoque de lente, cámaras que se deslizan y etalonaje. El mundo de cada escena es propio y procedural, sin modelos externos.
 
+## Lecciones de electromagnetismo
+
+Nueve animaciones horizontales (1920×1080, 30 fps), una por capítulo, del bloque de electrostática, corriente continua y magnetostática:
+
+| Composición | Capítulo |
+|---|---|
+| `Cap27` … `Cap31` | Carga, campo, Gauss, potencial, capacitores |
+| `Cap32` y `Cap33` | Corriente, resistencia y circuitos de corriente continua |
+| `Cap34` y `Cap35` | Campo magnético y ley de Ampère |
+
+Cada lección explica las ideas del capítulo y resuelve **cinco ejercicios originales**, con el enunciado, el diagrama y el álgebra en pantalla. No son transcripciones de los problemas de Resnick, Halliday y Krane: entrenan los mismos métodos, con datos y redacción propios.
+
+```bash
+python voice/gen_lecciones.py lecciones.json   # voz es-MX-DaliaNeural y src/lecciones/tiempos.ts
+scripts/render-lecciones.sh
+```
+
+La voz lee el título, el enunciado y cada paso, y la pantalla avanza con ella. `scripts/render-lecciones.sh` deja `out/final/Capitulo 27.mp4` … `Capitulo 35.mp4`, ya con el audio.
+
 ## Estado
 
 | Pieza | Estado |
