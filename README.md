@@ -65,6 +65,17 @@ scripts/finish.sh 1 2 3 4 5 6 7
 
 `finish.sh` deja `out/final/Cancer de Mama - Escena N.mp4`. Para ver una composición en vivo: `npx remotion studio src/index.ts`.
 
+## Tutorial del personal (admin de La Route 14)
+
+Siete videos verticales, uno por parte del panel en `laroute14.com/admin`: entrar, pedidos, menú y precios, horario, sellos, galería, y gráficas / historial / papelera. La voz es es-MX-DaliaNeural. El audio y el video no se versionan.
+
+```bash
+python voice/gen_admin.py
+scripts/render-admin.sh
+```
+
+Quedan en `out/final/AdminEntrar.mp4` y el resto de composiciones `Admin*`.
+
 ## Qué no está en el repositorio
 
 Los videos y los `.wav`/`.mp3` generados no se versionan (se regeneran con los pasos de arriba; el video completo pesa más de 300 MB y supera el límite de GitHub por archivo). Tampoco se incluyen `node_modules/` ni `out/`.

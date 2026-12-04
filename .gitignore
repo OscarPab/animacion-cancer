@@ -3,5 +3,6 @@ out/
 # audio y video generados: se regeneran con los scripts (ver README)
 *.wav
 *.mp3
+*.m4a
 *.mp4
 *.zip
